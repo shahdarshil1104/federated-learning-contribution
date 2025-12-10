@@ -1,0 +1,11 @@
+# More rounds: test impact of longer global training
+num_clients: 5
+num_rounds: 5
+local_epochs: 1
+batch_size: 64
+lr: 0.01
+
+alpha: 0.3
+noniid: false
+
+compute_contributions: true

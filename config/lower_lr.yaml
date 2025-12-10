@@ -1,0 +1,11 @@
+# Lower learning rate: test stability vs speed
+num_clients: 5
+num_rounds: 3
+local_epochs: 1
+batch_size: 64
+lr: 0.001
+
+alpha: 0.3
+noniid: false
+
+compute_contributions: true

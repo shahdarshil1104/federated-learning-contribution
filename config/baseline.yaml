@@ -1,0 +1,15 @@
+# Baseline configuration
+num_clients: 5
+num_rounds: 3
+local_epochs: 1
+batch_size: 64
+lr: 0.01
+
+# Dirichlet alpha for Non-IID experiments
+alpha: 0.3
+
+# Whether to use Non-IID splitting in this run
+noniid: false   # set true if you want to directly run Non-IID from main.py
+
+# Whether to run Leave-One-Out contribution estimation
+compute_contributions: true

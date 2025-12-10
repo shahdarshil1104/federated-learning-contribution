@@ -1,0 +1,11 @@
+# Stronger Non-IID: more skewed label distribution
+num_clients: 5
+num_rounds: 3
+local_epochs: 1
+batch_size: 64
+lr: 0.01
+
+alpha: 0.1    # more skewed than 0.3
+noniid: true  # directly run Non-IID scenario
+
+compute_contributions: true
